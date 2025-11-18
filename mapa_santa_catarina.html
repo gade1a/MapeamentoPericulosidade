@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b8205b1d531391d580ba2c0af3d8ac1d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style='position: fixed; top: 10px; left: 50%; transform: translateX(-50%); background-color: white; padding: 10px; border: 2px solid grey; z-index:9999; font-size:18px; font-weight:bold;'>Ranking de Segurança - Santa Catarina</div>
+    
+<div style='position: fixed; bottom: 20px; left: 20px; width: 280px; height: 130px; background-color: white; border:2px solid grey; z-index:9999; font-size:14px;'>
+<b>Legenda:</b><br>
+<i class='fa fa-map-marker' style='color:green'></i> Cidades Seguras<br>
+<i class='fa fa-map-marker' style='color:red'></i> Cidades Perigosas<br>
+<i class='fa fa-map-marker' style='color:blue'></i> Pontos Turísticos com Ocorrências
+</div>
+    
+            <div class="folium-map" id="map_b8205b1d531391d580ba2c0af3d8ac1d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b8205b1d531391d580ba2c0af3d8ac1d = L.map(
+                "map_b8205b1d531391d580ba2c0af3d8ac1d",
+                {
+                    center: [-27.5954, -48.548],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_b24be5445b27a7225e7ba33a2cc3ad99 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_b24be5445b27a7225e7ba33a2cc3ad99.addTo(map_b8205b1d531391d580ba2c0af3d8ac1d);
+        
+    
+            var feature_group_b526566d45703ef96a7517aafe0b3ca3 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_9b80d94cb11ca3f3098e13caee1ddcdc = L.marker(
+                [-27.0977, -48.9107],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_34f0b3480b414ecb2d10738fcf882620 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9a0ea5007fb793c83da4fb6193d6c2ad = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72ac2ee8254cac6c816650052286c3ba = $(`<div id="html_72ac2ee8254cac6c816650052286c3ba" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Brusque</h4>Ranking: 1<br>Taxa homicídios: 1.43 por 100 mil</div></div>`)[0];
+                popup_9a0ea5007fb793c83da4fb6193d6c2ad.setContent(html_72ac2ee8254cac6c816650052286c3ba);
+            
+        
+
+        marker_9b80d94cb11ca3f3098e13caee1ddcdc.bindPopup(popup_9a0ea5007fb793c83da4fb6193d6c2ad)
+        ;
+
+        
+    
+    
+                marker_9b80d94cb11ca3f3098e13caee1ddcdc.setIcon(icon_34f0b3480b414ecb2d10738fcf882620);
+            
+    
+            var marker_b915e16e3535da7532d8fc76d9040c49 = L.marker(
+                [-26.4851, -49.0713],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_8609cbd7497b805fb87af390e0864f64 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f02fa397b6a55da437ce851ee7701575 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e296eae4c41d128970732701216e566d = $(`<div id="html_e296eae4c41d128970732701216e566d" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Jaraguá do Sul</h4>Ranking: 2<br>Taxa homicídios: 1.8 por 100 mil</div></div>`)[0];
+                popup_f02fa397b6a55da437ce851ee7701575.setContent(html_e296eae4c41d128970732701216e566d);
+            
+        
+
+        marker_b915e16e3535da7532d8fc76d9040c49.bindPopup(popup_f02fa397b6a55da437ce851ee7701575)
+        ;
+
+        
+    
+    
+                marker_b915e16e3535da7532d8fc76d9040c49.setIcon(icon_8609cbd7497b805fb87af390e0864f64);
+            
+    
+            var marker_996d5e07c415ced948b0043c4b5465b3 = L.marker(
+                [-28.4713, -49.0144],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_c7196078d7faedfade38810b7049d5a4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_689095f30bf6f2417b3602050a4eda2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16842dae68ef97c82414cc7d4cad987d = $(`<div id="html_16842dae68ef97c82414cc7d4cad987d" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Tubarão</h4>Ranking: 3<br>Taxa homicídios: 2.1 por 100 mil</div></div>`)[0];
+                popup_689095f30bf6f2417b3602050a4eda2f.setContent(html_16842dae68ef97c82414cc7d4cad987d);
+            
+        
+
+        marker_996d5e07c415ced948b0043c4b5465b3.bindPopup(popup_689095f30bf6f2417b3602050a4eda2f)
+        ;
+
+        
+    
+    
+                marker_996d5e07c415ced948b0043c4b5465b3.setIcon(icon_c7196078d7faedfade38810b7049d5a4);
+            
+    
+            var marker_480397deee56a8d5803d07c6954d2403 = L.marker(
+                [-26.9156, -49.0706],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_5412f68147ab01f6bd70cf4e63ac3a61 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_804c7ac9d5d72a0772fc916364435673 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26245d1fc5140b4783a523576a9e5f2f = $(`<div id="html_26245d1fc5140b4783a523576a9e5f2f" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Blumenau</h4>Ranking: 4<br>Taxa homicídios: 2.5 por 100 mil</div></div>`)[0];
+                popup_804c7ac9d5d72a0772fc916364435673.setContent(html_26245d1fc5140b4783a523576a9e5f2f);
+            
+        
+
+        marker_480397deee56a8d5803d07c6954d2403.bindPopup(popup_804c7ac9d5d72a0772fc916364435673)
+        ;
+
+        
+    
+    
+                marker_480397deee56a8d5803d07c6954d2403.setIcon(icon_5412f68147ab01f6bd70cf4e63ac3a61);
+            
+    
+            var marker_a44722372dfc51c9722e1f7b40f88d3d = L.marker(
+                [-27.6455, -48.6677],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_32e13346e678cc3d86424dcc833f115c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6f2d9cf18750b4ad022921e19aa3d4f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9402f723b8c6517b627dd73bf0d8839e = $(`<div id="html_9402f723b8c6517b627dd73bf0d8839e" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Palhoça</h4>Ranking: 5<br>Taxa homicídios: 2.8 por 100 mil</div></div>`)[0];
+                popup_6f2d9cf18750b4ad022921e19aa3d4f2.setContent(html_9402f723b8c6517b627dd73bf0d8839e);
+            
+        
+
+        marker_a44722372dfc51c9722e1f7b40f88d3d.bindPopup(popup_6f2d9cf18750b4ad022921e19aa3d4f2)
+        ;
+
+        
+    
+    
+                marker_a44722372dfc51c9722e1f7b40f88d3d.setIcon(icon_32e13346e678cc3d86424dcc833f115c);
+            
+    
+            var marker_6eee21f281b1e6af5d8b642ffa058ab4 = L.marker(
+                [-28.6723, -49.3739],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_e7090b2a7d22be03cbfd1d3835e429b5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_98c78204fae6308943531aa51fdeb577 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf0f507ec942ee5f6de73c1d01483fe3 = $(`<div id="html_cf0f507ec942ee5f6de73c1d01483fe3" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Criciúma</h4>Ranking: 6<br>Taxa homicídios: 3.0 por 100 mil</div></div>`)[0];
+                popup_98c78204fae6308943531aa51fdeb577.setContent(html_cf0f507ec942ee5f6de73c1d01483fe3);
+            
+        
+
+        marker_6eee21f281b1e6af5d8b642ffa058ab4.bindPopup(popup_98c78204fae6308943531aa51fdeb577)
+        ;
+
+        
+    
+    
+                marker_6eee21f281b1e6af5d8b642ffa058ab4.setIcon(icon_e7090b2a7d22be03cbfd1d3835e429b5);
+            
+    
+            var marker_0cb1a6ce0f1e1ff65dcb08d369d6b318 = L.marker(
+                [-27.0244, -48.6503],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_74e031d76db53a8e75c5dbfba5714670 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_af08a0dfe31b4543da53b30042204d7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ec83f6cd43d0fdc01b6de461e525c3f = $(`<div id="html_5ec83f6cd43d0fdc01b6de461e525c3f" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Camboriú</h4>Ranking: 7<br>Taxa homicídios: 3.2 por 100 mil</div></div>`)[0];
+                popup_af08a0dfe31b4543da53b30042204d7a.setContent(html_5ec83f6cd43d0fdc01b6de461e525c3f);
+            
+        
+
+        marker_0cb1a6ce0f1e1ff65dcb08d369d6b318.bindPopup(popup_af08a0dfe31b4543da53b30042204d7a)
+        ;
+
+        
+    
+    
+                marker_0cb1a6ce0f1e1ff65dcb08d369d6b318.setIcon(icon_74e031d76db53a8e75c5dbfba5714670);
+            
+    
+            var marker_9430a6106ee401bcc21a679a96e36c3d = L.marker(
+                [-26.3045, -48.8487],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_7afd279817a5e01405dc47131993a580 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_66890d71494fd64c509a7994edd34882 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_818aa71f8d58b5fb205f1544aa8bd59b = $(`<div id="html_818aa71f8d58b5fb205f1544aa8bd59b" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Joinville</h4>Ranking: 8<br>Taxa homicídios: 3.5 por 100 mil</div></div>`)[0];
+                popup_66890d71494fd64c509a7994edd34882.setContent(html_818aa71f8d58b5fb205f1544aa8bd59b);
+            
+        
+
+        marker_9430a6106ee401bcc21a679a96e36c3d.bindPopup(popup_66890d71494fd64c509a7994edd34882)
+        ;
+
+        
+    
+    
+                marker_9430a6106ee401bcc21a679a96e36c3d.setIcon(icon_7afd279817a5e01405dc47131993a580);
+            
+    
+            var marker_3ce7edcac0f4fe1aa4ce7d8b86645b13 = L.marker(
+                [-27.815, -50.3259],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_62f5c2f794bfc33dfe07702577379d5a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_36c1259725737d38f15132fb91bfe4e3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37c8f181e32166a0748b02a55577a6d5 = $(`<div id="html_37c8f181e32166a0748b02a55577a6d5" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Lages</h4>Ranking: 9<br>Taxa homicídios: 3.7 por 100 mil</div></div>`)[0];
+                popup_36c1259725737d38f15132fb91bfe4e3.setContent(html_37c8f181e32166a0748b02a55577a6d5);
+            
+        
+
+        marker_3ce7edcac0f4fe1aa4ce7d8b86645b13.bindPopup(popup_36c1259725737d38f15132fb91bfe4e3)
+        ;
+
+        
+    
+    
+                marker_3ce7edcac0f4fe1aa4ce7d8b86645b13.setIcon(icon_62f5c2f794bfc33dfe07702577379d5a);
+            
+    
+            var marker_68555f98f1576455b48f2ea6b3f3a262 = L.marker(
+                [-27.5954, -48.548],
+                {
+}
+            ).addTo(feature_group_b526566d45703ef96a7517aafe0b3ca3);
+        
+    
+            var icon_8b898ba688a05a5b6af981297dd7d278 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_88a70ea710c8866196a8a02cb22ae12e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b07da836ddbe75469b4f2cf5a19242d8 = $(`<div id="html_b07da836ddbe75469b4f2cf5a19242d8" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Florianópolis</h4>Ranking: 10<br>Taxa homicídios: 4.0 por 100 mil</div></div>`)[0];
+                popup_88a70ea710c8866196a8a02cb22ae12e.setContent(html_b07da836ddbe75469b4f2cf5a19242d8);
+            
+        
+
+        marker_68555f98f1576455b48f2ea6b3f3a262.bindPopup(popup_88a70ea710c8866196a8a02cb22ae12e)
+        ;
+
+        
+    
+    
+                marker_68555f98f1576455b48f2ea6b3f3a262.setIcon(icon_8b898ba688a05a5b6af981297dd7d278);
+            
+    
+            feature_group_b526566d45703ef96a7517aafe0b3ca3.addTo(map_b8205b1d531391d580ba2c0af3d8ac1d);
+        
+    
+            var feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_f8009e890880e9b03e43be767631a52c = L.marker(
+                [-26.3045, -48.8487],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_d4480f52f2e6aea90c9c2dacd8df4246 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2d9046a278d66fafb38627bebf4fd619 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee086207ec10af4ce8a45c0d428790ba = $(`<div id="html_ee086207ec10af4ce8a45c0d428790ba" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Joinville</h4>Ranking: 1<br>Homicídios: 51 casos</div></div>`)[0];
+                popup_2d9046a278d66fafb38627bebf4fd619.setContent(html_ee086207ec10af4ce8a45c0d428790ba);
+            
+        
+
+        marker_f8009e890880e9b03e43be767631a52c.bindPopup(popup_2d9046a278d66fafb38627bebf4fd619)
+        ;
+
+        
+    
+    
+                marker_f8009e890880e9b03e43be767631a52c.setIcon(icon_d4480f52f2e6aea90c9c2dacd8df4246);
+            
+    
+            var marker_0f39c5db597e2e7f3c06bfff7a12cde7 = L.marker(
+                [-27.5954, -48.548],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_b314879cd05ba2aa7520ab88206d412d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9586024132e9d00f9218dea1062e3e81 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6209fd45b976e73b88eab31b5b820b1b = $(`<div id="html_6209fd45b976e73b88eab31b5b820b1b" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Florianópolis</h4>Ranking: 2<br>Homicídios: 40 casos</div></div>`)[0];
+                popup_9586024132e9d00f9218dea1062e3e81.setContent(html_6209fd45b976e73b88eab31b5b820b1b);
+            
+        
+
+        marker_0f39c5db597e2e7f3c06bfff7a12cde7.bindPopup(popup_9586024132e9d00f9218dea1062e3e81)
+        ;
+
+        
+    
+    
+                marker_0f39c5db597e2e7f3c06bfff7a12cde7.setIcon(icon_b314879cd05ba2aa7520ab88206d412d);
+            
+    
+            var marker_7a7c7f2600f47ffc58f8f8382899d9bc = L.marker(
+                [-27.6136, -48.6366],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_8a5e9f1a2a3a2ae668c5e6546d3da642 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_fb07bd3cccf17987d3ee120f87e527ba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5080ecccd7d3d60d1954ad23784301d = $(`<div id="html_d5080ecccd7d3d60d1954ad23784301d" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>São José</h4>Ranking: 3<br>Homicídios: 28 casos</div></div>`)[0];
+                popup_fb07bd3cccf17987d3ee120f87e527ba.setContent(html_d5080ecccd7d3d60d1954ad23784301d);
+            
+        
+
+        marker_7a7c7f2600f47ffc58f8f8382899d9bc.bindPopup(popup_fb07bd3cccf17987d3ee120f87e527ba)
+        ;
+
+        
+    
+    
+                marker_7a7c7f2600f47ffc58f8f8382899d9bc.setIcon(icon_8a5e9f1a2a3a2ae668c5e6546d3da642);
+            
+    
+            var marker_d4afeec0111e2df3d02f244c4a999e50 = L.marker(
+                [-26.9156, -49.0706],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_22e4f4e367de9bb19d768862d7e84447 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f5d0a6194b3062a4a27cdf48ca78e76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1f8002604400941a0bc4e9c82386641a = $(`<div id="html_1f8002604400941a0bc4e9c82386641a" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Blumenau</h4>Ranking: 4<br>Homicídios: 23 casos</div></div>`)[0];
+                popup_0f5d0a6194b3062a4a27cdf48ca78e76.setContent(html_1f8002604400941a0bc4e9c82386641a);
+            
+        
+
+        marker_d4afeec0111e2df3d02f244c4a999e50.bindPopup(popup_0f5d0a6194b3062a4a27cdf48ca78e76)
+        ;
+
+        
+    
+    
+                marker_d4afeec0111e2df3d02f244c4a999e50.setIcon(icon_22e4f4e367de9bb19d768862d7e84447);
+            
+    
+            var marker_3e64324112224778d4b8039fd56c7fcc = L.marker(
+                [-26.9926, -48.635],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_fd9d3f155823726db95fa4a67117b7f0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2c3644fa9db1096e2a71d2755f45da1d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52c3b04c098a51ed6dd138b50b704262 = $(`<div id="html_52c3b04c098a51ed6dd138b50b704262" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Balneário Camboriú</h4>Ranking: 5<br>Homicídios: 12 casos</div></div>`)[0];
+                popup_2c3644fa9db1096e2a71d2755f45da1d.setContent(html_52c3b04c098a51ed6dd138b50b704262);
+            
+        
+
+        marker_3e64324112224778d4b8039fd56c7fcc.bindPopup(popup_2c3644fa9db1096e2a71d2755f45da1d)
+        ;
+
+        
+    
+    
+                marker_3e64324112224778d4b8039fd56c7fcc.setIcon(icon_fd9d3f155823726db95fa4a67117b7f0);
+            
+    
+            var marker_ca09878051442724c8b8524eb6098dc1 = L.marker(
+                [-26.9101, -48.6705],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_e2df94b3690fa792bad3443e3bbe288f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0f763820dc2b8023c36cee82d08baadb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f5188e6e40e4dd16b5c23d867c001e3 = $(`<div id="html_7f5188e6e40e4dd16b5c23d867c001e3" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Itajaí</h4>Ranking: 6<br>Homicídios: 11 casos</div></div>`)[0];
+                popup_0f763820dc2b8023c36cee82d08baadb.setContent(html_7f5188e6e40e4dd16b5c23d867c001e3);
+            
+        
+
+        marker_ca09878051442724c8b8524eb6098dc1.bindPopup(popup_0f763820dc2b8023c36cee82d08baadb)
+        ;
+
+        
+    
+    
+                marker_ca09878051442724c8b8524eb6098dc1.setIcon(icon_e2df94b3690fa792bad3443e3bbe288f);
+            
+    
+            var marker_6bcd37a03fd1f53a3e5e19a28de6a528 = L.marker(
+                [-26.8982, -48.6546],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_2263b7ce00a43107b22950e592945f13 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_03fae02af0a6edd044a9aa505939a104 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c08534902003026271fb227f8ea72fd5 = $(`<div id="html_c08534902003026271fb227f8ea72fd5" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Navegantes</h4>Ranking: 7<br>Homicídios: 10 casos</div></div>`)[0];
+                popup_03fae02af0a6edd044a9aa505939a104.setContent(html_c08534902003026271fb227f8ea72fd5);
+            
+        
+
+        marker_6bcd37a03fd1f53a3e5e19a28de6a528.bindPopup(popup_03fae02af0a6edd044a9aa505939a104)
+        ;
+
+        
+    
+    
+                marker_6bcd37a03fd1f53a3e5e19a28de6a528.setIcon(icon_2263b7ce00a43107b22950e592945f13);
+            
+    
+            var marker_3d60203db96a12416b9423b0da5dbd10 = L.marker(
+                [-27.1004, -52.6152],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_35064bad53ec1bd7dbed93de47a14621 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6f8ade3c47f8c348a6902b510b2b21e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d21cf43b3f00d3fdb33f23fae10eddd6 = $(`<div id="html_d21cf43b3f00d3fdb33f23fae10eddd6" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Chapecó</h4>Ranking: 8<br>Homicídios: 9 casos</div></div>`)[0];
+                popup_6f8ade3c47f8c348a6902b510b2b21e0.setContent(html_d21cf43b3f00d3fdb33f23fae10eddd6);
+            
+        
+
+        marker_3d60203db96a12416b9423b0da5dbd10.bindPopup(popup_6f8ade3c47f8c348a6902b510b2b21e0)
+        ;
+
+        
+    
+    
+                marker_3d60203db96a12416b9423b0da5dbd10.setIcon(icon_35064bad53ec1bd7dbed93de47a14621);
+            
+    
+            var marker_872feb5b9b37bff8598a304e69904cf3 = L.marker(
+                [-27.0244, -48.6503],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_37b2bcdb1fb01eea28c0411fbea1ce2e = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c4e2339fd1b601cafa2435fade645348 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d75537ea60f66fa09f669f488a08099 = $(`<div id="html_3d75537ea60f66fa09f669f488a08099" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Camboriú</h4>Ranking: 9<br>Homicídios: 8 casos</div></div>`)[0];
+                popup_c4e2339fd1b601cafa2435fade645348.setContent(html_3d75537ea60f66fa09f669f488a08099);
+            
+        
+
+        marker_872feb5b9b37bff8598a304e69904cf3.bindPopup(popup_c4e2339fd1b601cafa2435fade645348)
+        ;
+
+        
+    
+    
+                marker_872feb5b9b37bff8598a304e69904cf3.setIcon(icon_37b2bcdb1fb01eea28c0411fbea1ce2e);
+            
+    
+            var marker_f2b0f93817a52442d180ed502a910e43 = L.marker(
+                [-27.6455, -48.6677],
+                {
+}
+            ).addTo(feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72);
+        
+    
+            var icon_b0fdd83b6e97c6ec423bae19ed13dd45 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_b3ec1db3ad100c6af6e9286b73447fcf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c4bf43a1c6969390e7916e2929c8382 = $(`<div id="html_2c4bf43a1c6969390e7916e2929c8382" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Palhoça</h4>Ranking: 10<br>Homicídios: 7 casos</div></div>`)[0];
+                popup_b3ec1db3ad100c6af6e9286b73447fcf.setContent(html_2c4bf43a1c6969390e7916e2929c8382);
+            
+        
+
+        marker_f2b0f93817a52442d180ed502a910e43.bindPopup(popup_b3ec1db3ad100c6af6e9286b73447fcf)
+        ;
+
+        
+    
+    
+                marker_f2b0f93817a52442d180ed502a910e43.setIcon(icon_b0fdd83b6e97c6ec423bae19ed13dd45);
+            
+    
+            feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72.addTo(map_b8205b1d531391d580ba2c0af3d8ac1d);
+        
+    
+            var feature_group_6cb0cdda23c17f41cb612e502c15d58d = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_6197391c76353375514aff3a1d5437f2 = L.marker(
+                [-26.769, -48.6226],
+                {
+}
+            ).addTo(feature_group_6cb0cdda23c17f41cb612e502c15d58d);
+        
+    
+            var icon_89726af41adb2ae331f2dff9a730e61a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9cc5660fc61bbbfa2a0ca789fb251032 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33cd9fb85950a7039db2ef29e4a1f935 = $(`<div id="html_33cd9fb85950a7039db2ef29e4a1f935" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Beto Carrero World</h4>Cidade: Penha<br>Ocorrência: Furtos e estelionatos em alta temporada</div></div>`)[0];
+                popup_9cc5660fc61bbbfa2a0ca789fb251032.setContent(html_33cd9fb85950a7039db2ef29e4a1f935);
+            
+        
+
+        marker_6197391c76353375514aff3a1d5437f2.bindPopup(popup_9cc5660fc61bbbfa2a0ca789fb251032)
+        ;
+
+        
+    
+    
+                marker_6197391c76353375514aff3a1d5437f2.setIcon(icon_89726af41adb2ae331f2dff9a730e61a);
+            
+    
+            var marker_126ce2c6df71acfa8811f94eb0ebf4ae = L.marker(
+                [-27.6376, -48.4528],
+                {
+}
+            ).addTo(feature_group_6cb0cdda23c17f41cb612e502c15d58d);
+        
+    
+            var icon_c632893c7e9f6ff26b54b28552a418e5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_53670a7ed3868c301b2ca1d4be0d7378 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_39d2564732392f64e793f46a3e1f976d = $(`<div id="html_39d2564732392f64e793f46a3e1f976d" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Praia da Joaquina</h4>Cidade: Florianópolis<br>Ocorrência: Redução de furtos (-17%) e roubos (-22%) na temporada</div></div>`)[0];
+                popup_53670a7ed3868c301b2ca1d4be0d7378.setContent(html_39d2564732392f64e793f46a3e1f976d);
+            
+        
+
+        marker_126ce2c6df71acfa8811f94eb0ebf4ae.bindPopup(popup_53670a7ed3868c301b2ca1d4be0d7378)
+        ;
+
+        
+    
+    
+                marker_126ce2c6df71acfa8811f94eb0ebf4ae.setIcon(icon_c632893c7e9f6ff26b54b28552a418e5);
+            
+    
+            var marker_1f76b724f35cd208cef0cdd60f204a24 = L.marker(
+                [-26.9926, -48.635],
+                {
+}
+            ).addTo(feature_group_6cb0cdda23c17f41cb612e502c15d58d);
+        
+    
+            var icon_8a6d1f6d40c54302221eda11be2f97a0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_247bc4adb8986bdddaad005dc7b09bab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e4640605777dd780757927ab5e9ca361 = $(`<div id="html_e4640605777dd780757927ab5e9ca361" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Parque Unipraias</h4>Cidade: Balneário Camboriú<br>Ocorrência: Taxa de homicídios: 12,9 por 100 mil habitantes</div></div>`)[0];
+                popup_247bc4adb8986bdddaad005dc7b09bab.setContent(html_e4640605777dd780757927ab5e9ca361);
+            
+        
+
+        marker_1f76b724f35cd208cef0cdd60f204a24.bindPopup(popup_247bc4adb8986bdddaad005dc7b09bab)
+        ;
+
+        
+    
+    
+                marker_1f76b724f35cd208cef0cdd60f204a24.setIcon(icon_8a6d1f6d40c54302221eda11be2f97a0);
+            
+    
+            var marker_a7ecfbe466bfab9fbe7dbc8d00753a1a = L.marker(
+                [-28.39, -49.59],
+                {
+}
+            ).addTo(feature_group_6cb0cdda23c17f41cb612e502c15d58d);
+        
+    
+            var icon_c3c0b1c696b178447e24cdc8e489522b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8697d768a4948757fbcd1b0bc0622ce9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66f81f851846abc650f7988930817e87 = $(`<div id="html_66f81f851846abc650f7988930817e87" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Serra do Rio do Rastro</h4>Cidade: Lauro Müller<br>Ocorrência: Ocorrências ligadas a acidentes e segurança viária</div></div>`)[0];
+                popup_8697d768a4948757fbcd1b0bc0622ce9.setContent(html_66f81f851846abc650f7988930817e87);
+            
+        
+
+        marker_a7ecfbe466bfab9fbe7dbc8d00753a1a.bindPopup(popup_8697d768a4948757fbcd1b0bc0622ce9)
+        ;
+
+        
+    
+    
+                marker_a7ecfbe466bfab9fbe7dbc8d00753a1a.setIcon(icon_c3c0b1c696b178447e24cdc8e489522b);
+            
+    
+            var marker_c59f442188e9aa8dcd1a9774301d17c3 = L.marker(
+                [-28.1267, -48.6667],
+                {
+}
+            ).addTo(feature_group_6cb0cdda23c17f41cb612e502c15d58d);
+        
+    
+            var icon_3c6b0bf67616dd1e931ad2814f8c4724 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_cf09b0abc0900be4337dc0b8e369d854 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fda5377dcf9c14f3a6c7233741e4c9f3 = $(`<div id="html_fda5377dcf9c14f3a6c7233741e4c9f3" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Praia do Rosa</h4>Cidade: Imbituba<br>Ocorrência: Furtos ocasionais durante alta temporada</div></div>`)[0];
+                popup_cf09b0abc0900be4337dc0b8e369d854.setContent(html_fda5377dcf9c14f3a6c7233741e4c9f3);
+            
+        
+
+        marker_c59f442188e9aa8dcd1a9774301d17c3.bindPopup(popup_cf09b0abc0900be4337dc0b8e369d854)
+        ;
+
+        
+    
+    
+                marker_c59f442188e9aa8dcd1a9774301d17c3.setIcon(icon_3c6b0bf67616dd1e931ad2814f8c4724);
+            
+    
+            var marker_13b99299841264b7af3ea17c2f623bb4 = L.marker(
+                [-26.1935119, -49.2623351],
+                {
+}
+            ).addTo(feature_group_6cb0cdda23c17f41cb612e502c15d58d);
+        
+    
+            var icon_39e98f72ddfa089aa895845a1f2d2903 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d6d8c8f0f9dc6e7e01cbd964c700ec73 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_06cfd7a322c4b5e57006e8c47a9e1c78 = $(`<div id="html_06cfd7a322c4b5e57006e8c47a9e1c78" style="width: 100.0%; height: 100.0%;"><div style='width:200px;'><h4>Praça de Esportes Mauricio Foitte</h4>Cidade: Campo Alegre<br>Ocorrência: Furtos e pequenos roubos</div></div>`)[0];
+                popup_d6d8c8f0f9dc6e7e01cbd964c700ec73.setContent(html_06cfd7a322c4b5e57006e8c47a9e1c78);
+            
+        
+
+        marker_13b99299841264b7af3ea17c2f623bb4.bindPopup(popup_d6d8c8f0f9dc6e7e01cbd964c700ec73)
+        ;
+
+        
+    
+    
+                marker_13b99299841264b7af3ea17c2f623bb4.setIcon(icon_39e98f72ddfa089aa895845a1f2d2903);
+            
+    
+            feature_group_6cb0cdda23c17f41cb612e502c15d58d.addTo(map_b8205b1d531391d580ba2c0af3d8ac1d);
+        
+    
+            var layer_control_7f52839abdc9a73b0008ced66b1a21b4_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_b24be5445b27a7225e7ba33a2cc3ad99,
+                },
+                overlays :  {
+                    "Cidades Mais Seguras" : feature_group_b526566d45703ef96a7517aafe0b3ca3,
+                    "Cidades Mais Perigosas" : feature_group_5b3a32bd6b0e3bdb4d2881ca6e560f72,
+                    "Pontos Tur\u00edsticos com Ocorr\u00eancias" : feature_group_6cb0cdda23c17f41cb612e502c15d58d,
+                },
+            };
+            let layer_control_7f52839abdc9a73b0008ced66b1a21b4 = L.control.layers(
+                layer_control_7f52839abdc9a73b0008ced66b1a21b4_layers.base_layers,
+                layer_control_7f52839abdc9a73b0008ced66b1a21b4_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_b8205b1d531391d580ba2c0af3d8ac1d);
+
+        
+</script>
+</html>
